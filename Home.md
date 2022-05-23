@@ -14,3 +14,9 @@ Laptop setup for Developer with Docker Desktop & Applications.
 Legends
 - ✅ - DONE
 - ❌ - NOT DONE
+
+
+[11]: https://github.com/rajasoun/aws-hub/wiki/Setup-Updates:-Ajith-Kumar
+[12]: https://github.com/rajasoun/aws-hub/wiki/Setup-Updates:-Manu-Hali
+[13]: https://github.com/rajasoun/aws-hub/wiki/Status-Updates:-Pratim-Sil
+[14]: https://github.com/rajasoun/aws-hub/wiki/Status-Updates:--Rohini-Gorige
