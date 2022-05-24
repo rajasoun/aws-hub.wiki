@@ -57,7 +57,7 @@ ci-cd config-prerequisite
 
 ## 3.Configure gpg, pass and aws-vault
 
-**Step: [3.1] Generate a new GPG private key** 
+**Step: [3.1] ** 
 
 <u>Command Executed:</u>
 ```
