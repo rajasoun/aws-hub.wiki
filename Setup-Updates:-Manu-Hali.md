@@ -150,3 +150,32 @@ aws-whoami <aws_profile>
 
 -------------------------------------------------------------------------------------------------------------------------
 
+### 6. AWS Consolidated Bill for Current month using aws-vault
+
+**1. Get Identity by account. Select aws-vault**
+ 
+<u>command</u>
+
+```
+/workspaces/tools/all_bills.sh
+```
+
+<u>output</u>
+
+![image](https://user-images.githubusercontent.com/94919578/169982552-81061a8f-7fc3-4850-ab55-2879a571507a.png)
+
+-------------------------------------------------------------------------------------------------------------------------
+
+**2. view your aws bill**
+
+<u>command</u>
+
+```
+column -t -s,  /tmp/reports/aws-hub/aws-cli/bill.csv
+```
+
+<u>output</u>
+
+![image](https://user-images.githubusercontent.com/94919578/169984028-488c9c36-79af-49a3-a3fe-718fedb34495.png)
+
+-------------------------------------------------------------------------------------------------------------------------
