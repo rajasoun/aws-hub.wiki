@@ -86,7 +86,7 @@ generate_gpg_keys
 
 <img width="808" alt="Screenshot 2022-05-24 at 1 30 53 PM" src="https://user-images.githubusercontent.com/102589729/169980580-9708ec5d-5fd7-4461-acdb-20d954428642.png">
 
-**Step: [3.2] Initialize the password-storage DB using the GPG public key ID or the associated email**
+**Step: [3.2]Initialize the password-storage DB using the GPG public key ID or the associated email**
 
 
 <u>Command Executed:</u>
@@ -105,6 +105,7 @@ init_pass_store
 
 <img width="808" alt="Screenshot 2022-05-24 at 1 33 17 PM" src="https://user-images.githubusercontent.com/102589729/169981127-d379d4cb-3686-474e-949d-16ddc4409dd8.png">
 
+**Step: [3.3]Configure aws-vault through wrapper**
 
 <u>Command Executed:</u>
 ```
@@ -115,5 +116,69 @@ aws-env
 <img width="440" alt="Screenshot 2022-05-24 at 1 38 32 PM" src="https://user-images.githubusercontent.com/102589729/169982195-04f3df7b-f340-4757-a566-c8dadd6ecf87.png">
 
 
+## 4.Start Server
 
+** Step [4.1]in Visual Studio Terminal , start the server**
+
+<u>Command Executed:</u>
+
+```
+go mod tidy
+aws-env go run main.go start
+```
+
+<u>Output:</u>
+
+<img width="561" alt="Screenshot 2022-05-24 at 1 58 39 PM" src="https://user-images.githubusercontent.com/102589729/169986376-60221936-b0c0-427b-be64-aad0ba083cfc.png">
+
+<img width="598" alt="Screenshot 2022-05-24 at 1 59 28 PM" src="https://user-images.githubusercontent.com/102589729/169986607-5699baf1-c778-49e4-9cca-c8202ba0d287.png">
+
+
+**Step: [4.2]In another terminal, query the rest end point**
+
+<u>Command Executed:</u>
+
+```
+AWS_PROFILE=<profile_name>
+http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
+```
+
+<u>Output:</u>
+
+<img width="598" alt="Screenshot 2022-05-24 at 2 02 31 PM" src="https://user-images.githubusercontent.com/102589729/169987203-4d2a9ef3-7a5b-4d16-a893-02a5f02aab2b.png">
+
+<img width="743" alt="Screenshot 2022-05-24 at 2 04 39 PM" src="https://user-images.githubusercontent.com/102589729/169987629-8b1a7eaf-f1bf-46da-bd89-03fb78f3e0b0.png">
+
+## 5. aws-Identity
+
+<u>Command Executed:</u>
+
+```
+aws-whoami <aws_profile>
+```
+<u>Output:</u>
+
+<img width="743" alt="Screenshot 2022-05-24 at 2 07 45 PM" src="https://user-images.githubusercontent.com/102589729/169988251-2ece8133-a554-453f-8a0a-27f003b61aa8.png">
+
+## 6.AWS Consolidated Bill for Current month using aws-vault
+
+**Step: [6.1]Get Identity by account. Select aws-vault**
+
+<u>Command Executed:</u>
+```
+/workspaces/tools/all_bills.sh
+```
+<u>Output:</u>
+
+<img width="743" alt="Screenshot 2022-05-24 at 2 09 56 PM" src="https://user-images.githubusercontent.com/102589729/169988867-7f87a7af-f72f-4693-ad43-864f870742c9.png">
+
+
+**Step: [6.2]View Bill**
+
+<u>Command Executed:</u>
+```
+column -t -s,  /tmp/reports/aws-cost-hub/aws-cli/bill.csv
+```
+<u>Output:</u>
+<img width="749" alt="Screenshot 2022-05-24 at 2 14 31 PM" src="https://user-images.githubusercontent.com/102589729/169989839-9a23849d-9daa-4127-a504-cad901898805.png">
 
