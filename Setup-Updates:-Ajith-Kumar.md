@@ -57,7 +57,7 @@ ci-cd config-prerequisite
 
 ## 3.Configure gpg, pass and aws-vault
 
-**Step: [3.1] ** 
+**Step: [3.1] Gentrate gpg Keys** 
 
 <u>Command Executed:</u>
 ```
@@ -86,7 +86,7 @@ generate_gpg_keys
 
 <img width="808" alt="Screenshot 2022-05-24 at 1 30 53 PM" src="https://user-images.githubusercontent.com/102589729/169980580-9708ec5d-5fd7-4461-acdb-20d954428642.png">
 
-**Step: [3.2]Initialize the password-storage DB using the GPG public key ID or the associated email**
+**Step: [3.2] Initialize the password-storage DB using the GPG public key ID or the associated email**
 
 
 <u>Command Executed:</u>
@@ -105,7 +105,7 @@ init_pass_store
 
 <img width="808" alt="Screenshot 2022-05-24 at 1 33 17 PM" src="https://user-images.githubusercontent.com/102589729/169981127-d379d4cb-3686-474e-949d-16ddc4409dd8.png">
 
-**Step: [3.3]Configure aws-vault through wrapper**
+**Step: [3.3] Configure aws-vault through wrapper**
 
 <u>Command Executed:</u>
 ```
@@ -118,7 +118,7 @@ aws-env
 
 ## 4.Start Server
 
-** Step [4.1]in Visual Studio Terminal , start the server**
+** Step [4.1] in Visual Studio Terminal , start the server**
 
 <u>Command Executed:</u>
 
@@ -134,7 +134,7 @@ aws-env go run main.go start
 <img width="598" alt="Screenshot 2022-05-24 at 1 59 28 PM" src="https://user-images.githubusercontent.com/102589729/169986607-5699baf1-c778-49e4-9cca-c8202ba0d287.png">
 
 
-**Step: [4.2]In another terminal, query the rest end point**
+**Step: [4.2] In another terminal, query the rest end point**
 
 <u>Command Executed:</u>
 
@@ -162,7 +162,7 @@ aws-whoami <aws_profile>
 
 ## 6.AWS Consolidated Bill for Current month using aws-vault
 
-**Step: [6.1]Get Identity by account. Select aws-vault**
+**Step: [6.1] Get Identity by account. Select aws-vault**
 
 <u>Command Executed:</u>
 ```
@@ -173,7 +173,7 @@ aws-whoami <aws_profile>
 <img width="743" alt="Screenshot 2022-05-24 at 2 09 56 PM" src="https://user-images.githubusercontent.com/102589729/169988867-7f87a7af-f72f-4693-ad43-864f870742c9.png">
 
 
-**Step: [6.2]View Bill**
+**Step: [6.2] View Bill**
 
 <u>Command Executed:</u>
 ```
