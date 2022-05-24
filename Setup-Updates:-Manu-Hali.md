@@ -88,7 +88,51 @@ aws-env
 
 ![image](https://user-images.githubusercontent.com/94919578/169977859-7f35786a-142c-4601-b68f-edb6d33280a9.png)
 
+![image](https://user-images.githubusercontent.com/94919578/169979033-7cb1507f-5982-4174-8872-96bf97a7b0a3.png)
+
+
 ### 4. Start the Server
 
+**1. In Visual Studio Terminal , start the server**
+
 <u>command</u>
+
+```
+go mod tidy
+aws-env go run main.go start
+```
+
+<u>output</u>
+
+![image](https://user-images.githubusercontent.com/94919578/169979267-6f9176b5-9033-4818-9d53-b3a204e27694.png)
+
+![image](https://user-images.githubusercontent.com/94919578/169980440-86700924-5490-486a-84a5-3d3c7cc593c0.png)
+
+**2. In another terminal, query the rest end point**
+
+<u>command</u>
+
+```
+AWS_PROFILE=<profile_name>
+http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
+```
+
+<u>output</u>
+
+![image](https://user-images.githubusercontent.com/94919578/169980584-1c531d76-5135-47d9-9faa-1645953c548c.png)
+
+### 5. aws-identity
+
+**Get your aws Identity by account**
+
+<u>command</u>
+
+```
+aws-whoami <aws_profile>
+```
+
+<u>output</u>
+
+![image](https://user-images.githubusercontent.com/94919578/169981342-9c1efba6-57c2-4a92-9894-761ea4fa2d42.png)
+
 
