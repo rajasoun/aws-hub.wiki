@@ -102,6 +102,8 @@ aws-env
 
 ![image](https://user-images.githubusercontent.com/98005780/170030506-7ffcca36-e9b0-4361-82c3-a75574065cd5.png)
 
+![image](https://user-images.githubusercontent.com/98005780/170031262-6637e62a-08d8-41af-a5cf-e9bd52142315.png)
+
 
 
 -------------------------------------------------------------------------------------------------------------------------
@@ -121,7 +123,7 @@ aws-env go run main.go start
 
 ![image](https://user-images.githubusercontent.com/94919578/169979267-6f9176b5-9033-4818-9d53-b3a204e27694.png)
 
-![image](https://user-images.githubusercontent.com/94919578/169980440-86700924-5490-486a-84a5-3d3c7cc593c0.png)
+![image](https://user-images.githubusercontent.com/98005780/170032080-15b5d007-48f6-4de8-9496-dcde1bc81405.png)
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -136,7 +138,7 @@ http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169980584-1c531d76-5135-47d9-9faa-1645953c548c.png)
+![image](https://user-images.githubusercontent.com/98005780/170032303-98cc06f6-ca76-4822-a270-447d2d6b9edb.png)
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -152,7 +154,8 @@ aws-whoami <aws_profile>
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169981342-9c1efba6-57c2-4a92-9894-761ea4fa2d42.png)
+![image](https://user-images.githubusercontent.com/98005780/170032399-e780ae87-2a07-4125-b38a-747c4f8abf0d.png)
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -168,7 +171,8 @@ aws-whoami <aws_profile>
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169982552-81061a8f-7fc3-4850-ab55-2879a571507a.png)
+![image](https://user-images.githubusercontent.com/98005780/170032585-925fb9a5-29dd-4c69-8253-0fbabb84d61b.png)
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
