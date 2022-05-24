@@ -180,5 +180,6 @@ aws-whoami <aws_profile>
 column -t -s,  /tmp/reports/aws-cost-hub/aws-cli/bill.csv
 ```
 <u>Output:</u>
+
 <img width="749" alt="Screenshot 2022-05-24 at 2 14 31 PM" src="https://user-images.githubusercontent.com/102589729/169989839-9a23849d-9daa-4127-a504-cad901898805.png">
 
