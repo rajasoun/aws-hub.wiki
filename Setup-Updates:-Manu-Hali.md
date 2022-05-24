@@ -171,11 +171,11 @@ aws-whoami <aws_profile>
 <u>command</u>
 
 ```
-column -t -s,  /tmp/reports/aws-hub/aws-cli/bill.csv
+column -t -s,  /tmp/reports/aws-cost-hub/aws-cli/bill.csv
 ```
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169984028-488c9c36-79af-49a3-a3fe-718fedb34495.png)
+![image](https://user-images.githubusercontent.com/94919578/169992901-9d6ba19b-7537-4b2b-9025-f66d0f16f1bd.png)
 
 -------------------------------------------------------------------------------------------------------------------------
