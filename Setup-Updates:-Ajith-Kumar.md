@@ -28,3 +28,24 @@ code .
 
 <u>Output:</u>
 
+<img width="573" alt="Screenshot 2022-05-24 at 1 04 00 PM" src="https://user-images.githubusercontent.com/102589729/169976174-22e0e50e-868d-4824-a726-538bfc6ba629.png">
+
+
+**Step: [2.3] automated test of the setup**
+
+<u>Command Executed:</u>
+
+```
+/workspaces/tests/system/e2e_tests.sh
+```
+<u>Output:</u>
+
+<img width="573" alt="Screenshot 2022-05-24 at 1 14 11 PM" src="https://user-images.githubusercontent.com/102589729/169976864-6862a5da-70e4-4b0c-bad2-6ed55023d237.png">
+
+**Step: [2.4] configure gpg, pass and aws-vault for AWS Programatic access via API**
+
+<u>Command Executed:</u>
+
+```
+ci-cd config-prerequisite
+```
