@@ -86,6 +86,8 @@ generate_gpg_keys
 
 <img width="808" alt="Screenshot 2022-05-24 at 1 30 53 PM" src="https://user-images.githubusercontent.com/102589729/169980580-9708ec5d-5fd7-4461-acdb-20d954428642.png">
 
+**Step: [3.2] Initialize the password-storage DB using the GPG public key ID or the associated email**
+
 
 <u>Command Executed:</u>
 ```
