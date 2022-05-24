@@ -49,3 +49,69 @@ code .
 ```
 ci-cd config-prerequisite
 ```
+
+<u>Output:</u>
+
+<img width="573" alt="Screenshot 2022-05-24 at 1 17 46 PM" src="https://user-images.githubusercontent.com/102589729/169977795-dbb4c2fa-b497-4104-bcf1-b659ad9499f9.png">
+
+
+## 3.Configure gpg, pass and aws-vault
+
+**Step: [3.1] Generate a new GPG private key** 
+
+<u>Command Executed:</u>
+```
+generate_git_config
+```
+<u>Output:</u>
+
+ 
+<img width="621" alt="Screenshot 2022-05-24 at 1 25 07 PM" src="https://user-images.githubusercontent.com/102589729/169979478-4a98f6b2-2198-48ef-80f2-692e407aa9c3.png">
+
+
+<u>Command Executed:</u>
+```
+gssh_config
+```
+<u>Output:</u>
+
+<img width="808" alt="Screenshot 2022-05-24 at 1 28 24 PM" src="https://user-images.githubusercontent.com/102589729/169980085-0e1e9c50-0a94-49a3-a3b2-09ae87740cf2.png">
+
+
+<u>Command Executed:</u>
+```
+generate_gpg_keys
+```
+<u>Output:</u>
+
+<img width="808" alt="Screenshot 2022-05-24 at 1 30 53 PM" src="https://user-images.githubusercontent.com/102589729/169980580-9708ec5d-5fd7-4461-acdb-20d954428642.png">
+
+
+<u>Command Executed:</u>
+```
+gpg2 --list-keys
+```
+<u>Output:</u>
+
+<img width="808" alt="Screenshot 2022-05-24 at 1 32 01 PM" src="https://user-images.githubusercontent.com/102589729/169980836-c476efc9-20a6-4a58-b4de-e3762820dd80.png">
+
+<u>Command Executed:</u>
+```
+init_pass_store
+```
+<u>Output:</u>
+
+<img width="808" alt="Screenshot 2022-05-24 at 1 33 17 PM" src="https://user-images.githubusercontent.com/102589729/169981127-d379d4cb-3686-474e-949d-16ddc4409dd8.png">
+
+
+<u>Command Executed:</u>
+```
+aws-env
+```
+<u>Output:</u>
+
+<img width="440" alt="Screenshot 2022-05-24 at 1 38 32 PM" src="https://user-images.githubusercontent.com/102589729/169982195-04f3df7b-f340-4757-a566-c8dadd6ecf87.png">
+
+
+
+
