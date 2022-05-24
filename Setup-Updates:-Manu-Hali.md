@@ -28,6 +28,8 @@ code .
 
 ![image](https://user-images.githubusercontent.com/94919578/169972491-b8365b37-0617-48e8-9e76-63d10204e304.png)
 
+-------------------------------------------------------------------------------------------------------------------------
+
 ### 2. Development Setup
 
 **1. Open folder in a container**
@@ -47,6 +49,8 @@ ci-cd config-prerequisite
 
 ![image](https://user-images.githubusercontent.com/94919578/169975210-fa7105d9-d5ef-4e91-ab5f-7042225d6126.png)
 
+-------------------------------------------------------------------------------------------------------------------------
+
 ### 3. Configure gpg, pass and aws-vault
 
 **1. Generate a new GPG private key. (Optional if you already have a GPG key setup and trusted on the system)**
@@ -60,6 +64,8 @@ generate_gpg_keys
 <u>output</u>
 
 ![image](https://user-images.githubusercontent.com/94919578/169976832-efe55869-38d1-40c0-9b8a-6ff00846ab39.png)
+
+-------------------------------------------------------------------------------------------------------------------------
 
 **2. Initialize the password-storage DB using the GPG public key ID or the associated email**
 
@@ -76,6 +82,8 @@ init_pass_store
 
 ![image](https://user-images.githubusercontent.com/94919578/169977500-bf8e3238-5b06-41b3-a084-9bc7c81196fc.png)
 
+-------------------------------------------------------------------------------------------------------------------------
+
 **3. Configure aws-vault through wrapper**
 
 <u>command</u>
@@ -90,6 +98,7 @@ aws-env
 
 ![image](https://user-images.githubusercontent.com/94919578/169979033-7cb1507f-5982-4174-8872-96bf97a7b0a3.png)
 
+-------------------------------------------------------------------------------------------------------------------------
 
 ### 4. Start the Server
 
@@ -108,6 +117,8 @@ aws-env go run main.go start
 
 ![image](https://user-images.githubusercontent.com/94919578/169980440-86700924-5490-486a-84a5-3d3c7cc593c0.png)
 
+-------------------------------------------------------------------------------------------------------------------------
+
 **2. In another terminal, query the rest end point**
 
 <u>command</u>
@@ -120,6 +131,8 @@ http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
 <u>output</u>
 
 ![image](https://user-images.githubusercontent.com/94919578/169980584-1c531d76-5135-47d9-9faa-1645953c548c.png)
+
+-------------------------------------------------------------------------------------------------------------------------
 
 ### 5. aws-identity
 
@@ -135,4 +148,5 @@ aws-whoami <aws_profile>
 
 ![image](https://user-images.githubusercontent.com/94919578/169981342-9c1efba6-57c2-4a92-9894-761ea4fa2d42.png)
 
+-------------------------------------------------------------------------------------------------------------------------
 
