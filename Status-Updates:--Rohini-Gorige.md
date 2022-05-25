@@ -6,6 +6,10 @@ Windows Laptop - Refer to [win10x-onboard](https://github.com/rajasoun/win10x-on
 
 #### Windows
 
+
+<u>command</u> 
+
+
 ```sh
 cd ~\workspace\win10x-onboard/
 git pull --rebase
@@ -24,7 +28,9 @@ code .
 
 <u>Output</u>
 
+
 <img width="420" alt="setup 1" src="https://user-images.githubusercontent.com/102786626/170126134-a2294cea-bcce-46ff-841b-0f89902fdb4b.PNG">
+
 
 <img width="466" alt="setup 2" src="https://user-images.githubusercontent.com/102786626/170126436-2d63b28d-2446-4592-a23f-c0c34c53d979.PNG">
 
@@ -32,25 +38,44 @@ code .
 
 ### 2. Development Setup
 
+
 **1. Open folder in a container**
+
 
 **2.Open Terminal in visual studio code and run**
 
+
+<u>command</u>
+
+
 ```
 /workspaces/tests/system/e2e_tests.sh
+```
+
+<u>output</u>
+
+
+<img width="486" alt="part 1" src="https://user-images.githubusercontent.com/102786626/170127598-8d6f6af9-9ccb-4148-ada9-f10f9b55f46d.PNG">
+
+
+<u>command</u>
+
+
+```
 ci-cd config-prerequisite
 ```
 
 <u>output</u>
 
-<img width="486" alt="part 1" src="https://user-images.githubusercontent.com/102786626/170127598-8d6f6af9-9ccb-4148-ada9-f10f9b55f46d.PNG">
-
 
 <img width="431" alt="part 2" src="https://user-images.githubusercontent.com/102786626/170127945-c52dd0c4-2e82-4a7e-ab02-7c8c59307420.PNG">
 
 
+<u>command</u>
+
 <img width="399" alt="part 1 1" src="https://user-images.githubusercontent.com/102786626/170128546-f959f6bd-6fda-4b0e-8112-a29e90073586.PNG">
 
+<u>command</u>
 
 <img width="823" alt="part 1 2" src="https://user-images.githubusercontent.com/102786626/170129003-0319124c-81cc-4557-a44b-4556317ddf4e.PNG">
 
@@ -89,8 +114,9 @@ init_pass_store
 
 <img width="503" alt="part 2 1" src="https://user-images.githubusercontent.com/102786626/170130428-e895ed49-5572-401d-9893-61b07e5cf3a9.PNG">
 
+<u>command</u>
 
-<img width="578" alt="part 1 4" src="https://user-images.githubusercontent.com/102786626/170129473-f9d0bdd6-de3c-48d2-a607-f9c078322280.PNG">
+<img width="417" alt="part 2 5" src="https://user-images.githubusercontent.com/102786626/170183115-e0d6f011-a5ec-49b7-ba27-17ff9ac3963a.PNG">
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -143,7 +169,6 @@ http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
 <u>output</u>
 
 
-<img width="591" alt="part 4" src="https://user-images.githubusercontent.com/102786626/170181108-9c212394-e01a-41f5-9566-ce1ebaff552e.PNG">
 
 
 -------------------------------------------------------------------------------------------------------------------------
@@ -160,7 +185,9 @@ aws-whoami <aws_profile>
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169981342-9c1efba6-57c2-4a92-9894-761ea4fa2d42.png)
+
+<img width="397" alt="part 5 1" src="https://user-images.githubusercontent.com/102786626/170183423-72519bc9-598c-4862-81d1-8eaf67a61649.PNG">
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -176,7 +203,9 @@ aws-whoami <aws_profile>
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169982552-81061a8f-7fc3-4850-ab55-2879a571507a.png)
+
+<img width="468" alt="part 5 2" src="https://user-images.githubusercontent.com/102786626/170183518-9eb8c7ca-a09b-47be-be4e-fd8d1efe9878.PNG">
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -190,6 +219,8 @@ column -t -s,  /tmp/reports/aws-cost-hub/aws-cli/bill.csv
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169992901-9d6ba19b-7537-4b2b-9025-f66d0f16f1bd.png)
+
+<img width="561" alt="part 5 3" src="https://user-images.githubusercontent.com/102786626/170183654-0ddfb2c0-583a-4cae-8943-ab1152f35e82.PNG">
+
 
 -------------------------------------------------------------------------------------------------------------------------
