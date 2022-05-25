@@ -100,7 +100,8 @@ aws-env
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/98005780/170030506-7ffcca36-e9b0-4361-82c3-a75574065cd5.png)
+![image](https://user-images.githubusercontent.com/98005780/170180709-14848d23-6e61-4054-b9e3-54256e768876.png)
+
 
 ![image](https://user-images.githubusercontent.com/98005780/170031262-6637e62a-08d8-41af-a5cf-e9bd52142315.png)
 
