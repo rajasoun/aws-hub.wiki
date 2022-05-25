@@ -73,9 +73,28 @@ ci-cd config-prerequisite
 
 <u>command</u>
 
+
+```
+$ generate_git_config
+```
+
+
+<u>output</u>
+
+
 <img width="399" alt="part 1 1" src="https://user-images.githubusercontent.com/102786626/170128546-f959f6bd-6fda-4b0e-8112-a29e90073586.PNG">
 
+
 <u>command</u>
+
+
+```
+$ gssh_config
+```
+
+
+<u>output</u>
+
 
 <img width="823" alt="part 1 2" src="https://user-images.githubusercontent.com/102786626/170129003-0319124c-81cc-4557-a44b-4556317ddf4e.PNG">
 
@@ -106,7 +125,6 @@ generate_gpg_keys
 
 ```
 gpg2 --list-keys
-init_pass_store
 ```
 
 <u>output</u>
@@ -114,7 +132,14 @@ init_pass_store
 
 <img width="503" alt="part 2 1" src="https://user-images.githubusercontent.com/102786626/170130428-e895ed49-5572-401d-9893-61b07e5cf3a9.PNG">
 
+
 <u>command</u>
+
+
+```
+init_pass_store
+```
+
 
 <img width="417" alt="part 2 5" src="https://user-images.githubusercontent.com/102786626/170183115-e0d6f011-a5ec-49b7-ba27-17ff9ac3963a.PNG">
 
@@ -144,12 +169,22 @@ aws-env
 
 ```
 go mod tidy
-aws-env go run main.go start
 ```
 
 <u>output</u>
 
 <img width="408" alt="3 1" src="https://user-images.githubusercontent.com/102786626/170131169-4f142409-e90f-43f3-8a0c-e68d21484b7f.PNG">
+
+
+<u>command</u>
+
+
+```
+aws-env go run main.go start
+```
+
+
+<u>output</u>
 
 
 <img width="516" alt="part 2 3" src="https://user-images.githubusercontent.com/102786626/170181282-554e24d0-b3ce-4a4d-b305-341357919b8b.PNG">
@@ -158,6 +193,7 @@ aws-env go run main.go start
 -------------------------------------------------------------------------------------------------------------------------
 
 **2. In another terminal, query the rest end point**
+
 
 <u>command</u>
 
@@ -169,13 +205,16 @@ http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
 <u>output</u>
 
 
+<img width="590" alt="part 5" src="https://user-images.githubusercontent.com/102786626/170185133-1f66115c-7b06-4f90-a347-432c013c386a.PNG">
 
 
 -------------------------------------------------------------------------------------------------------------------------
 
 ### 5. aws-identity
 
+
 **Get your aws Identity by account**
+
 
 <u>command</u>
 
@@ -197,9 +236,11 @@ aws-whoami <aws_profile>
  
 <u>command</u>
 
+
 ```
 /workspaces/tools/all_bills.sh
 ```
+
 
 <u>output</u>
 
