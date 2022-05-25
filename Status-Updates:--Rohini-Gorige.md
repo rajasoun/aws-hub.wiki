@@ -255,7 +255,7 @@ aws-whoami <aws_profile>
 <u>command</u>
 
 ```
-column -t -s,  /tmp/reports/aws-cost-hub/aws-cli/bill.csv
+column -t -s, /tmp/reports/aws-cost-hub/aws-cli/bill.csv
 ```
 
 <u>output</u>
