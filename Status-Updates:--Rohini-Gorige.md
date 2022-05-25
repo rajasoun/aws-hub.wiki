@@ -126,7 +126,8 @@ aws-env go run main.go start
 <img width="408" alt="3 1" src="https://user-images.githubusercontent.com/102786626/170131169-4f142409-e90f-43f3-8a0c-e68d21484b7f.PNG">
 
 
-![image](https://user-images.githubusercontent.com/94919578/169980440-86700924-5490-486a-84a5-3d3c7cc593c0.png)
+<img width="516" alt="part 2 3" src="https://user-images.githubusercontent.com/102786626/170181282-554e24d0-b3ce-4a4d-b305-341357919b8b.PNG">
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -141,7 +142,9 @@ http localhost:3000/aws/iam/account 'profile:$AWS_PROFILE'
 
 <u>output</u>
 
-![image](https://user-images.githubusercontent.com/94919578/169980584-1c531d76-5135-47d9-9faa-1645953c548c.png)
+
+<img width="591" alt="part 4" src="https://user-images.githubusercontent.com/102786626/170181108-9c212394-e01a-41f5-9566-ce1ebaff552e.PNG">
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
