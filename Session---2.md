@@ -9,3 +9,19 @@
 7. Lab & QA 
 
 **Level - Intermediate** 
+
+## Back to Basics 
+
+1. Interface 
+2. Structs 
+3. Functions & Methods 
+4. Maps 
+5. Pointers 
+
+Focus : 
+1. Mocking Using Interface 
+2. Structs within Struts 
+3. Function Returning Functions 
+4. Function Returns Structs to the caller function signature having an interface 
+
+Stretch - Go 1.8 Generics 
