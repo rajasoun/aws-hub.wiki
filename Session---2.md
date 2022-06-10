@@ -12,16 +12,14 @@
 
 ## Back to Basics 
 
-1. Interface 
-2. Structs 
-3. Functions & Methods 
-4. Maps 
-5. Pointers 
-
-Focus : 
-1. Mocking Using Interface 
-2. Structs within Struts 
-3. Function Returning Functions 
-4. Function Returns Structs to the caller function signature having an interface 
+1. Interface, Structs, Functions & Methods and Mocking 
+   * [Basic](https://github.com/rajasoun/aws-hub/tree/main/test/examples/interface)
+   * [Interface & Structs](https://github.com/rajasoun/aws-hub/blob/main/handlers/api/api.go)
+   * [Mocking](https://github.com/rajasoun/aws-hub/blob/main/service/aws/iam/usercount_test.go)
+2. Structs & Pointers 
+   * https://github.com/rajasoun/aws-hub/blob/main/test/e2e/e2e_flow.go)
+   * https://github.com/rajasoun/aws-hub/blob/main/handlers/aws_handler.go
+   * https://github.com/rajasoun/aws-hub/tree/main/service/aws/iam
+ 
 
 Stretch - Go 1.8 Generics 
